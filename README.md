@@ -14,7 +14,7 @@
 | Stage | Project | Focus | Status |
 | :--- | :--- | :--- | :--- |
 | **Foundation** | [`contextkit`](https://github.com/marisimondelossantos/contextkit) | Token-budgeted hybrid memory & context engine with native MCP server | Live |
-| **Intermediate** | `infergate` | OpenAI-compatible AI gateway: cascading router, semantic cache, guardrails | Planned |
+| **Intermediate** | [`infergate`](https://github.com/marisimondelossantos/infergate) | OpenAI-compatible AI gateway: cascading router, semantic cache, guardrails, OTel | Live |
 | **Advanced** | `traceval` | Multi-step agent trajectory evals, red-teaming, CI gate, SFT/DPO export | Planned |
 | **Flagship** | `aegis-harness` | Durable sandboxed agent harness with MCP, A2A, HITL & trace replay UI | Planned |
 
