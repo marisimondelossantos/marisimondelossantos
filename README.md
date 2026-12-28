@@ -13,9 +13,9 @@
 
 | Stage | Project | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **Foundation** | [`contextkit`](https://github.com/marisimondelossantos/contextkit) | Token-budgeted hybrid memory & context engine with native MCP server | Live |
-| **Intermediate** | [`infergate`](https://github.com/marisimondelossantos/infergate) | OpenAI-compatible AI gateway: cascading router, semantic cache, guardrails, OTel | Live |
-| **Advanced** | [`traceval`](https://github.com/marisimondelossantos/traceval) | Multi-step agent trajectory evals, red-teaming, judge calibration, SFT/DPO export | Live |
+| **Foundation** | [`contextkit`](https://github.com/marisimondelossantos/contextkit) | Token-budgeted hybrid memory & context engine with native MCP server | [![CI](https://github.com/marisimondelossantos/contextkit/actions/workflows/ci.yml/badge.svg)](https://github.com/marisimondelossantos/contextkit/actions/workflows/ci.yml) |
+| **Intermediate** | [`infergate`](https://github.com/marisimondelossantos/infergate) | OpenAI-compatible AI gateway: cascading router, semantic cache, guardrails, OTel | [![CI](https://github.com/marisimondelossantos/infergate/actions/workflows/ci.yml/badge.svg)](https://github.com/marisimondelossantos/infergate/actions/workflows/ci.yml) |
+| **Advanced** | [`traceval`](https://github.com/marisimondelossantos/traceval) | Multi-step agent trajectory evals, red-teaming, judge calibration, SFT/DPO export | [![CI](https://github.com/marisimondelossantos/traceval/actions/workflows/ci.yml/badge.svg)](https://github.com/marisimondelossantos/traceval/actions/workflows/ci.yml) |
 | **Flagship** | [`aegis-harness`](https://github.com/marisimondelossantos/aegis-harness) | Durable sandboxed agent harness with MCP, A2A, HITL & trace replay UI | Live |
 
 ## Core Stack
